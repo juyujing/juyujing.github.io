@@ -16,7 +16,7 @@ redirect_from:
 
 ## Experience
 
-### Algorithm Engineer Intern — Pharmaron
+### Research Scientist Intern — Pharmaron
 Beijing, China · Oct 2026 – Present
 
 - Conduct small-model scaling experiments to extrapolate larger-run performance and guide model size, training-token budgets, and compute allocation for pharmaceutical LLMs; target competitive general benchmarks and expert-level domain capabilities.
@@ -24,7 +24,7 @@ Beijing, China · Oct 2026 – Present
 - Study **constant-time n-gram lookup** and the separation of static knowledge retrieval from neural computation to expand knowledge capacity with limited added compute and preserve neural capacity for reasoning.
 - Optimize distributed training with **Megatron-LM, DeepSpeed, and Triton**, combining parameter/optimizer-state sharding, model parallelism, and GPU-kernel optimization for MoE workloads.
 
-### Algorithm Engineer Intern — Hithink RoyalFlush
+### Research Scientist Intern — Hithink RoyalFlush
 Hangzhou, China · Aug 2026 – Oct 2026  
 **AIME Investment Assistant**
 
